@@ -1,0 +1,5 @@
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\sdcservice\bin\Debug\sdcservice.dll
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\sdcservice\bin\Debug\sdcservice.pdb
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\sdcservice\obj\Debug\sdcservice.csprojResolveAssemblyReference.cache
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\sdcservice\obj\Debug\sdcservice.dll
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\sdcservice\obj\Debug\sdcservice.pdb

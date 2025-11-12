@@ -1,0 +1,27 @@
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\sdcservice\bin\Debug\sdctool.dll
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\sdcservice\bin\Debug\sdctool.pdb
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\sdcservice\bin\Debug\Newtonsoft.Json.dll
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\sdcservice\obj\Debug\sdctool.dll
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\sdcservice\obj\Debug\sdctool.pdb
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\sdcservice\bin\Debug\sdctool.dll
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\sdcservice\bin\Debug\sdctool.pdb
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\sdcservice\bin\Debug\Newtonsoft.Json.dll
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\sdcservice\obj\Debug\sdctool.dll
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\sdcservice\obj\Debug\sdctool.pdb
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\sdcservice\obj\Debug\sdctool.csprojResolveAssemblyReference.cache
+D:\C# Code\C# 2012\sdcservice\sdcservice\bin\Debug\sdctool.dll
+D:\C# Code\C# 2012\sdcservice\sdcservice\bin\Debug\sdctool.pdb
+D:\C# Code\C# 2012\sdcservice\sdcservice\bin\Debug\Newtonsoft.Json.dll
+D:\C# Code\C# 2012\sdcservice\sdcservice\obj\Debug\sdctool.csproj.CoreCompileInputs.cache
+D:\C# Code\C# 2012\sdcservice\sdcservice\obj\Debug\sdctool.csproj.CopyComplete
+D:\C# Code\C# 2012\sdcservice\sdcservice\obj\Debug\sdctool.dll
+D:\C# Code\C# 2012\sdcservice\sdcservice\obj\Debug\sdctool.pdb
+D:\C# Code\C# 2012\sdcservice\sdcservice\obj\Debug\sdctool.csprojAssemblyReference.cache
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\sdcservice\bin\Debug\sdctool.dll
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\sdcservice\bin\Debug\sdctool.pdb
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\sdcservice\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\sdcservice\obj\Debug\sdctool.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\sdcservice\obj\Debug\sdctool.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\sdcservice\obj\Debug\sdctool.csproj.Up2Date
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\sdcservice\obj\Debug\sdctool.dll
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\sdcservice\obj\Debug\sdctool.pdb

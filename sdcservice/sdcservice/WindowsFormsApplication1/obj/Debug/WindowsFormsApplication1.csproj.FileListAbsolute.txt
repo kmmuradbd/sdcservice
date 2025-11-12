@@ -1,0 +1,53 @@
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe.config
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.pdb
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\bin\Debug\sdctool.dll
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\bin\Debug\Newtonsoft.Json.dll
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\bin\Debug\sdctool.pdb
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csprojResolveAssemblyReference.cache
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form1.resources
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.GenerateResource.Cache
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.exe
+c:\users\adaerp\documents\visual studio 2012\Projects\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.pdb
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe.config
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.exe
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.pdb
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.pdb
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\sdctool.dll
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\Newtonsoft.Json.dll
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\sdctool.pdb
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form1.resources
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.GenerateResource.Cache
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csprojResolveAssemblyReference.cache
+E:\SZZT training materials(1)\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\QRCoder.dll
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe.config
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.pdb
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\sdctool.dll
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\Newtonsoft.Json.dll
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\bin\Debug\sdctool.pdb
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form1.resources
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.GenerateResource.cache
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.CoreCompileInputs.cache
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.CopyComplete
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.exe
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.pdb
+D:\C# Code\C# 2012\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csprojAssemblyReference.cache
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe.config
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.pdb
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\bin\Debug\sdctool.dll
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\bin\Debug\sdctool.pdb
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form1.resources
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsF.C2CC1009.Up2Date
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.exe
+C:\Users\Administrator\Desktop\sdcservice\sdcservice\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.pdb
